@@ -1,3 +1,7 @@
+/*
+ * Runs the factory robot hazard example from the command line and displays
+ * the result for the current use case.
+ */
 package com.bridgelabz;
 /*
  * This program accepts robot hazard inputs from the user, validates them,
@@ -10,6 +14,7 @@ import java.util.Scanner;
  public class FactoryRobotHazardAnalyzer {
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         //Taking the input from user.
         System.out.println("Enter the arm precision:");

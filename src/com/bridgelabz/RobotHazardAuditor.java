@@ -1,3 +1,7 @@
+/*
+ * Validates the arm precision and worker density, maps the machinery state
+ * to a risk factor, and calculates a hazard score.
+ */
 package com.bridgelabz;
 
 public class RobotHazardAuditor {
@@ -5,6 +9,7 @@ public class RobotHazardAuditor {
     public double calculateRisk(double armPrecision, int workerDensity, String machineryState)
             throws RobotSafetyException {
 
+        // Check the assessment inputs before calculating the risk score.
         if (armPrecision < 0.0 || armPrecision > 1.0) { // Validate arm precision
             throw new RobotSafetyException("Error: Arm precision must be 0.0-1.0");
         }
