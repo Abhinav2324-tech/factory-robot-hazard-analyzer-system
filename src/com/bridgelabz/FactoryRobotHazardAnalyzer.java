@@ -1,3 +1,7 @@
+/*
+ * Runs the factory robot hazard example from the command line and displays
+ * the result for the current use case.
+ */
 package com.bridgelabz;
 /*
  * This program accepts arm precision, worker density, and machinery state
@@ -12,6 +16,7 @@ public class FactoryRobotHazardAnalyzer {
     // Method to validate inputs and calculate hazard risk
     public double calculateRisk(double armPrecision, int workerDensity, String machineryState){
 
+        // Check the assessment inputs before calculating the risk score.
         if(armPrecision<0.0 || armPrecision>1.0){ // Validate arm precision
             System.out.println("Error: Arm precision must be 0.0-1.0");
             return -1;
@@ -41,6 +46,7 @@ public class FactoryRobotHazardAnalyzer {
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         //Taking the input from user.
         System.out.println("Enter the arm precision:");
