@@ -1,3 +1,7 @@
+/*
+ * Reads the robot arm, worker density, and machinery state inputs for the
+ * hazard assessment example.
+ */
 package com.bridgelabz;
 /*
  * This program accepts robot hazard-related inputs from the user,
@@ -9,6 +13,7 @@ package com.bridgelabz;
 import java.util.Scanner;
 public class FactoryRobotHazardAnalyzer {
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         //Taking the input from user.
         System.out.println("Enter the arm precision:");
