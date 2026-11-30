@@ -1,3 +1,7 @@
+/*
+ * Runs the factory robot hazard example from the command line and displays
+ * the result for the current use case.
+ */
 package com.bridgelabz;
 /*
  * This program accepts robot hazard inputs from the user and validates
@@ -13,6 +17,7 @@ import java.util.Scanner;
     public double calculateRisk(double armPrecision, int workerDensity, String machineryState)
     throws RobotSafetyException {
 
+        // Check the assessment inputs before calculating the risk score.
         if (armPrecision < 0.0 || armPrecision > 1.0) { // Validate arm precision
             throw new RobotSafetyException("Error: Arm precision must be 0.0-1.0");
         }
@@ -50,6 +55,7 @@ import java.util.Scanner;
     }
 
     public static void main(String[] args) {
+        // Open the console input used by this example.
         Scanner input=new Scanner(System.in);
         //Taking the input from user.
         System.out.println("Enter the arm precision:");
