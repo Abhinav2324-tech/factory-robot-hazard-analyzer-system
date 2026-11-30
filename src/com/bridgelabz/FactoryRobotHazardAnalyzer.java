@@ -5,6 +5,7 @@ package com.bridgelabz;
  */
 public class FactoryRobotHazardAnalyzer {
     public static void main(String[] args) {
+        // Run the sample and display the result at the command line.
         System.out.println("Factory Robot Hazard Analyzer");
     }
 }
